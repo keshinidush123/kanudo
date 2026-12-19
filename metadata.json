@@ -1,0 +1,6 @@
+{
+  "name": "lcu clock",
+  "description": "Offline precision clock with world time, alarms, multi-timers, stopwatch, and bedside mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
